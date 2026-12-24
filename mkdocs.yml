@@ -1,0 +1,12 @@
+site_name: DST dates dataset
+site_url: https://dst-dates.readthedocs.io/en/latest/
+site_description: Clock change dates for the US, UK, EU, Australia and New Zealand, 2007 to 2037, as CSV and JSON, generated from the IANA time zone database.
+repo_url: https://github.com/clockdays/dst-dates
+nav:
+  - The dataset: index.md
+  - Weeks when the gap is different: gap-weeks.md
+  - Testing code around a clock change: testing.md
+theme:
+  name: readthedocs
+markdown_extensions:
+  - tables
